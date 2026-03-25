@@ -1,0 +1,17 @@
+<h1>Página DragonBallSuper</h1>
+<hr />
+
+<section class="row">
+  <div class="col-12 col-sm-6">
+    <app-character-add
+      (add)="dragonBallService.addCharacter($event)">
+    </app-character-add>
+  </div>
+
+  <div class="col-12 col-sm-6">
+    <app-character-list
+      [characters]="dragonBallService.charactersReadonly()"
+      [listName]="'Listado de Personajes'">
+    </app-character-list>
+  </div>
+</section>
